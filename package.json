@@ -1,0 +1,13 @@
+{
+  "name": "cws",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Cloudy Web Services: website, quote engine and admin panel",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "NODE_ENV=production node server.js",
+    "dev": "node server.js",
+    "test": "node --test test/api.test.js"
+  }
+}
