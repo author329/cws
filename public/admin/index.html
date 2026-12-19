@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CWS Admin</title><meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form id="lf" class="lcard" novalidate>
+    <svg viewBox="0 0 64 44" width="56"><path fill="#318CE7" d="M16 42A14 14 0 0114 14a18 18 0 0135-4 16 16 0 011 32z"/></svg>
+    <h1>CWS Admin</h1>
+    <label for="lu">Username</label><input id="lu" autocomplete="username" required>
+    <label for="lp">Password</label><input id="lp" type="password" autocomplete="current-password" required>
+    <p class="err" id="le" role="alert"></p>
+    <button class="btn" type="submit">Sign in</button>
+    <a class="back" href="/">← Back to site</a>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <aside class="side">
+    <div class="brand"><svg viewBox="0 0 64 44" width="30"><path fill="#318CE7" d="M16 42A14 14 0 0114 14a18 18 0 0135-4 16 16 0 011 32z"/></svg> CWS Admin</div>
+    <nav id="tabs">
+      <button data-v="overview" class="on">Overview</button>
+      <button data-v="quotes">Quotes <span class="badge" id="b-new" hidden></span></button>
+      <button data-v="trials">Trial sites <span class="badge" id="b-tr" hidden></span></button>
+      <button data-v="subs">Subscribers</button>
+      <button data-v="pricing">Pricing</button>
+      <button data-v="content">Content</button>
+      <button data-v="settings">Settings</button>
+    </nav>
+    <div class="sfoot"><a href="/" target="_blank" rel="noopener">View site ↗</a><button id="logout" class="link">Sign out</button></div>
+  </aside>
+  <main id="view"></main>
+</div>
+<div id="drawer" class="drawer" hidden role="dialog" aria-modal="true" aria-label="Quote details"><div class="dback" id="dback"></div><div class="dpanel" id="dpanel"></div></div>
+<div id="toast" role="status"></div>
+<script src="/js/calc-core.js"></script>
+<script src="/admin/admin.js"></script>
+</body>
+</html>
